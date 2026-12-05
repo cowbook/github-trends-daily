@@ -1,66 +1,113 @@
 {
-  "date": "2026-12-04",
-  "fetched_at": "2026-12-04T00:30:43.180389+00:00",
-  "count": 16,
+  "date": "2026-12-05",
+  "fetched_at": "2026-12-05T00:20:50.610868+00:00",
+  "count": 10,
   "repos": [
     {
-      "url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "repo": "elementalsouls / Claude-BugHunter",
-      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "language": "Python",
-      "stars_today": 1422,
-      "total_stars": 34446,
-      "total_forks": 3367,
-      "contributors": [
-        "claude",
-        "elementalsouls",
-        "injectifytest",
-        "rudycelekli"
-      ]
-    },
-    {
-      "url": "https://github.com/obra/superpowers",
-      "repo": "obra / superpowers",
-      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "url": "https://github.com/mattpocock/skills",
+      "repo": "mattpocock / skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars_today": 904,
-      "total_stars": 332254,
-      "total_forks": 29728,
+      "stars_today": 694,
+      "total_stars": 339521,
+      "total_forks": 28691,
       "contributors": [
-        "obra",
-        "arittr",
+        "mattpocock",
         "claude",
-        "clkao",
-        "arimu1"
+        "gabimoncha"
       ]
     },
     {
-      "url": "https://github.com/HKUDS/CLI-Anything",
-      "repo": "HKUDS / CLI-Anything",
-      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "language": "Python",
-      "stars_today": 585,
-      "total_stars": 70541,
-      "total_forks": 6615,
+      "url": "https://github.com/bitcoin/bitcoin",
+      "repo": "bitcoin / bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars_today": 49,
+      "total_stars": 91022,
+      "total_forks": 39526,
       "contributors": [
-        "claude",
-        "AiMiDi",
-        "omerarslan0",
-        "hito0512"
+        "laanwj",
+        "fanquake",
+        "achow101",
+        "sipa",
+        "hebasto"
       ]
     },
     {
-      "url": "https://github.com/jingyaogong/minimind",
-      "repo": "jingyaogong / minimind",
-      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "language": "Python",
-      "stars_today": 513,
-      "total_stars": 75276,
-      "total_forks": 9974,
+      "url": "https://github.com/thesysdev/openui",
+      "repo": "thesysdev / openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars_today": 231,
+      "total_stars": 17177,
+      "total_forks": 1195,
       "contributors": [
-        "jingyaogong",
-        "Linxiushen",
-        "readlnh"
+        "AbhinRustagi",
+        "claude",
+        "zahlekhan"
+      ]
+    },
+    {
+      "url": "https://github.com/andrewyng/openworker",
+      "repo": "andrewyng / openworker",
+      "description": "",
+      "language": "Python",
+      "stars_today": 297,
+      "total_stars": 20405,
+      "total_forks": 2953,
+      "contributors": [
+        "rohitprasad15",
+        "devikaverma",
+        "claude",
+        "rkfshakti",
+        "Ayushdevo"
+      ]
+    },
+    {
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "repo": "Universidade-Livre / ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": "Unknown",
+      "stars_today": 59,
+      "total_stars": 0,
+      "total_forks": 0,
+      "contributors": [
+        "Camilotk",
+        "mateusrovedaa",
+        "matheusfelipeog",
+        "jeffque",
+        "alissongdev"
+      ]
+    },
+    {
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "repo": "ravindu644 / Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "stars_today": 135,
+      "total_stars": 3070,
+      "total_forks": 356,
+      "contributors": [
+        "ravindu644",
+        "weblate",
+        "yoshi3jp",
+        "snowwolf725",
+        "seriaTvT"
+      ]
+    },
+    {
+      "url": "https://github.com/Infisical/infisical",
+      "repo": "Infisical / infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars_today": 66,
+      "total_stars": 31343,
+      "total_forks": 2564,
+      "contributors": [
+        "varonix0",
+        "maidul98",
+        "akhilmhdh",
+        "sheensantoscapadngan"
       ]
     },
     {
@@ -68,9 +115,9 @@
       "repo": "cursor / plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars_today": 290,
-      "total_stars": 21370,
-      "total_forks": 2532,
+      "stars_today": 279,
+      "total_stars": 21648,
+      "total_forks": 2622,
       "contributors": [
         "cursoragent",
         "poteto",
@@ -79,173 +126,33 @@
       ]
     },
     {
-      "url": "https://github.com/firecrawl/firecrawl",
-      "repo": "firecrawl / firecrawl",
-      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "repo": "ChromeDevTools / chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars_today": 966,
-      "total_stars": 216246,
-      "total_forks": 11538,
+      "stars_today": 158,
+      "total_stars": 60597,
+      "total_forks": 4902,
       "contributors": [
-        "nickscamara",
-        "mogery",
-        "rafaelsideguide",
-        "abimaelmartell",
+        "OrKoN",
+        "dependabot",
+        "Lightning00Blade",
+        "yulunz"
+      ]
+    },
+    {
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "repo": "TauricResearch / TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars_today": 215,
+      "total_stars": 125094,
+      "total_forks": 23917,
+      "contributors": [
+        "EdwardoSunny",
+        "CadeYu",
+        "luohy15",
         "claude"
-      ]
-    },
-    {
-      "url": "https://github.com/nginx/nginx",
-      "repo": "nginx / nginx",
-      "description": "The official NGINX Open Source repository.",
-      "language": "C",
-      "stars_today": 119,
-      "total_stars": 34351,
-      "total_forks": 8696,
-      "contributors": [
-        "mdounin",
-        "arut",
-        "VBart",
-        "pluknet"
-      ]
-    },
-    {
-      "url": "https://github.com/openvinotoolkit/openvino",
-      "repo": "openvinotoolkit / openvino",
-      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "language": "C++",
-      "stars_today": 126,
-      "total_stars": 13741,
-      "total_forks": 4052,
-      "contributors": [
-        "rkazants",
-        "ilyachur",
-        "mvafin",
-        "dependabot"
-      ]
-    },
-    {
-      "url": "https://github.com/cathrynlavery/diagram-design",
-      "repo": "cathrynlavery / diagram-design",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "language": "HTML",
-      "stars_today": 759,
-      "total_stars": 78569,
-      "total_forks": 5463,
-      "contributors": [
-        "cathrynlavery",
-        "rudycelekli",
-        "mvanhorn",
-        "claude"
-      ]
-    },
-    {
-      "url": "https://github.com/mvanhorn/last30days-skill",
-      "repo": "mvanhorn / last30days-skill",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
-      "language": "Python",
-      "stars_today": 689,
-      "total_stars": 80220,
-      "total_forks": 7390,
-      "contributors": [
-        "mvanhorn",
-        "claude",
-        "tmchow",
-        "iliaal",
-        "dependabot"
-      ]
-    },
-    {
-      "url": "https://github.com/google-labs-code/stitch-skills",
-      "repo": "google-labs-code / stitch-skills",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "language": "TypeScript",
-      "stars_today": 490,
-      "total_stars": 16119,
-      "total_forks": 1847,
-      "contributors": [
-        "JLXIA",
-        "davideast",
-        "rudycelekli",
-        "Emp1500",
-        "dalmaer"
-      ]
-    },
-    {
-      "url": "https://github.com/mjmirza/app-store-compliance",
-      "repo": "mjmirza / app-store-compliance",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "language": "Shell",
-      "stars_today": 402,
-      "total_stars": 10958,
-      "total_forks": 890,
-      "contributors": [
-        "mjmirza",
-        "rudycelekli",
-        "satanyakiv",
-        "harpreetkbadhan"
-      ]
-    },
-    {
-      "url": "https://github.com/Tracer-Cloud/opensre",
-      "repo": "Tracer-Cloud / opensre",
-      "description": "The open-source agent for CI/CD reliability.",
-      "language": "Python",
-      "stars_today": 365,
-      "total_stars": 18025,
-      "total_forks": 2422,
-      "contributors": [
-        "davincios",
-        "VaibhavUpreti",
-        "muddlebee",
-        "YauhenBichel",
-        "cursoragent"
-      ]
-    },
-    {
-      "url": "https://github.com/toeverything/AFFiNE",
-      "repo": "toeverything / AFFiNE",
-      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
-      "language": "TypeScript",
-      "stars_today": 446,
-      "total_stars": 82141,
-      "total_forks": 6167,
-      "contributors": [
-        "darkskygit",
-        "pengx17",
-        "JimmFly",
-        "renovate",
-        "EYHN"
-      ]
-    },
-    {
-      "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
-      "repo": "XiaoYouChR / Ghost-Downloader-3",
-      "description": "The only downloader you need. 下载器的集大成者。",
-      "language": "Python",
-      "stars_today": 833,
-      "total_stars": 24260,
-      "total_forks": 1715,
-      "contributors": [
-        "XiaoYouChR",
-        "i0ntempest",
-        "LittleNightSong"
-      ]
-    },
-    {
-      "url": "https://github.com/zhouxiaoka/autoclip",
-      "repo": "zhouxiaoka / autoclip",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "language": "Python",
-      "stars_today": 694,
-      "total_stars": 21567,
-      "total_forks": 2988,
-      "contributors": [
-        "zhouxiaoka",
-        "cursoragent",
-        "claude",
-        "codex",
-        "HEOJUNFO"
       ]
     }
   ]

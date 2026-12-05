@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-05",
+  "fetched_at": "2026-12-05T00:20:50.610868+00:00",
+  "count": 10,
+  "repos": [
+    {
+      "url": "https://github.com/mattpocock/skills",
+      "repo": "mattpocock / skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_today": 694,
+      "total_stars": 339521,
+      "total_forks": 28691,
+      "contributors": [
+        "mattpocock",
+        "claude",
+        "gabimoncha"
+      ]
+    },
+    {
+      "url": "https://github.com/bitcoin/bitcoin",
+      "repo": "bitcoin / bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars_today": 49,
+      "total_stars": 91022,
+      "total_forks": 39526,
+      "contributors": [
+        "laanwj",
+        "fanquake",
+        "achow101",
+        "sipa",
+        "hebasto"
+      ]
+    },
+    {
+      "url": "https://github.com/thesysdev/openui",
+      "repo": "thesysdev / openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars_today": 231,
+      "total_stars": 17177,
+      "total_forks": 1195,
+      "contributors": [
+        "AbhinRustagi",
+        "claude",
+        "zahlekhan"
+      ]
+    },
+    {
+      "url": "https://github.com/andrewyng/openworker",
+      "repo": "andrewyng / openworker",
+      "description": "",
+      "language": "Python",
+      "stars_today": 297,
+      "total_stars": 20405,
+      "total_forks": 2953,
+      "contributors": [
+        "rohitprasad15",
+        "devikaverma",
+        "claude",
+        "rkfshakti",
+        "Ayushdevo"
+      ]
+    },
+    {
+      "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+      "repo": "Universidade-Livre / ciencia-da-computacao",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "language": "Unknown",
+      "stars_today": 59,
+      "total_stars": 0,
+      "total_forks": 0,
+      "contributors": [
+        "Camilotk",
+        "mateusrovedaa",
+        "matheusfelipeog",
+        "jeffque",
+        "alissongdev"
+      ]
+    },
+    {
+      "url": "https://github.com/ravindu644/Droidspaces-OSS",
+      "repo": "ravindu644 / Droidspaces-OSS",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "language": "Kotlin",
+      "stars_today": 135,
+      "total_stars": 3070,
+      "total_forks": 356,
+      "contributors": [
+        "ravindu644",
+        "weblate",
+        "yoshi3jp",
+        "snowwolf725",
+        "seriaTvT"
+      ]
+    },
+    {
+      "url": "https://github.com/Infisical/infisical",
+      "repo": "Infisical / infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars_today": 66,
+      "total_stars": 31343,
+      "total_forks": 2564,
+      "contributors": [
+        "varonix0",
+        "maidul98",
+        "akhilmhdh",
+        "sheensantoscapadngan"
+      ]
+    },
+    {
+      "url": "https://github.com/cursor/plugins",
+      "repo": "cursor / plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars_today": 279,
+      "total_stars": 21648,
+      "total_forks": 2622,
+      "contributors": [
+        "cursoragent",
+        "poteto",
+        "minupalaniappan",
+        "ericzakariasson"
+      ]
+    },
+    {
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "repo": "ChromeDevTools / chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars_today": 158,
+      "total_stars": 60597,
+      "total_forks": 4902,
+      "contributors": [
+        "OrKoN",
+        "dependabot",
+        "Lightning00Blade",
+        "yulunz"
+      ]
+    },
+    {
+      "url": "https://github.com/TauricResearch/TradingAgents",
+      "repo": "TauricResearch / TradingAgents",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "language": "TypeScript",
+      "stars_today": 215,
+      "total_stars": 125094,
+      "total_forks": 23917,
+      "contributors": [
+        "EdwardoSunny",
+        "CadeYu",
+        "luohy15",
+        "claude"
+      ]
+    }
+  ]
+}
