@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-06",
+  "fetched_at": "2026-12-06T00:22:17.030951+00:00",
+  "count": 14,
+  "repos": [
+    {
+      "url": "https://github.com/Infisical/infisical",
+      "repo": "Infisical / infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars_today": 499,
+      "total_stars": 31966,
+      "total_forks": 2723,
+      "contributors": [
+        "varonix0",
+        "maidul98",
+        "akhilmhdh",
+        "sheensantoscapadngan"
+      ]
+    },
+    {
+      "url": "https://github.com/jundot/omlx",
+      "repo": "jundot / omlx",
+      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "language": "Python",
+      "stars_today": 81,
+      "total_stars": 24478,
+      "total_forks": 2356,
+      "contributors": [
+        "jundot",
+        "claude",
+        "cfbraun"
+      ]
+    },
+    {
+      "url": "https://github.com/unslothai/unsloth",
+      "repo": "unslothai / unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars_today": 181,
+      "total_stars": 81205,
+      "total_forks": 7675,
+      "contributors": [
+        "danielhanchen",
+        "shimmyshimmer",
+        "NilayYadav",
+        "rolandtannous"
+      ]
+    },
+    {
+      "url": "https://github.com/mattpocock/skills",
+      "repo": "mattpocock / skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_today": 1125,
+      "total_stars": 340472,
+      "total_forks": 28890,
+      "contributors": [
+        "mattpocock",
+        "claude",
+        "gabimoncha"
+      ]
+    },
+    {
+      "url": "https://github.com/bitcoin/bitcoin",
+      "repo": "bitcoin / bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "language": "C++",
+      "stars_today": 307,
+      "total_stars": 91304,
+      "total_forks": 39661,
+      "contributors": [
+        "laanwj",
+        "fanquake",
+        "achow101",
+        "sipa",
+        "hebasto"
+      ]
+    },
+    {
+      "url": "https://github.com/Niko1221/Strata",
+      "repo": "Niko1221 / Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars_today": 804,
+      "total_stars": 51986,
+      "total_forks": 6022,
+      "contributors": [
+        "Niko1221",
+        "LaurentZuijdwijk",
+        "Vop3p"
+      ]
+    },
+    {
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "repo": "ggml-org / llama.cpp",
+      "description": "LLM inference in C/C++",
+      "language": "C++",
+      "stars_today": 173,
+      "total_stars": 137632,
+      "total_forks": 26676,
+      "contributors": [
+        "ggerganov",
+        "ngxson",
+        "CISC",
+        "JohannesGaessler",
+        "slaren"
+      ]
+    },
+    {
+      "url": "https://github.com/cursor/plugins",
+      "repo": "cursor / plugins",
+      "description": "Cursor plugin specification and official plugins",
+      "language": "TypeScript",
+      "stars_today": 274,
+      "total_stars": 21892,
+      "total_forks": 2756,
+      "contributors": [
+        "cursoragent",
+        "poteto",
+        "minupalaniappan",
+        "ericzakariasson"
+      ]
+    },
+    {
+      "url": "https://github.com/thesysdev/openui",
+      "repo": "thesysdev / openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars_today": 964,
+      "total_stars": 18201,
+      "total_forks": 1338,
+      "contributors": [
+        "AbhinRustagi",
+        "claude",
+        "zahlekhan"
+      ]
+    },
+    {
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "repo": "Alishahryar1 / free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars_today": 397,
+      "total_stars": 77263,
+      "total_forks": 12086,
+      "contributors": [
+        "Alishahryar1",
+        "claude",
+        "cursoragent",
+        "dependabot"
+      ]
+    },
+    {
+      "url": "https://github.com/figma/mcp-server-guide",
+      "repo": "figma / mcp-server-guide",
+      "description": "A guide on how to use the Figma MCP server",
+      "language": "Python",
+      "stars_today": 14,
+      "total_stars": 2391,
+      "total_forks": 303,
+      "contributors": [
+        "claude"
+      ]
+    },
+    {
+      "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "repo": "ChromeDevTools / chrome-devtools-mcp",
+      "description": "Chrome DevTools for coding agents",
+      "language": "TypeScript",
+      "stars_today": 345,
+      "total_stars": 60976,
+      "total_forks": 5041,
+      "contributors": [
+        "OrKoN",
+        "dependabot",
+        "Lightning00Blade",
+        "yulunz"
+      ]
+    },
+    {
+      "url": "https://github.com/VoltAgent/awesome-design-md",
+      "repo": "VoltAgent / awesome-design-md",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "language": "Unknown",
+      "stars_today": 1600,
+      "total_stars": 0,
+      "total_forks": 0,
+      "contributors": [
+        "necatiozmen",
+        "claude",
+        "omeraplak",
+        "doanbactam",
+        "LeeDoYup"
+      ]
+    },
+    {
+      "url": "https://github.com/ArnasDon/wacrm",
+      "repo": "ArnasDon / wacrm",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "language": "TypeScript",
+      "stars_today": 167,
+      "total_stars": 3266,
+      "total_forks": 7355,
+      "contributors": [
+        "ArnasDon",
+        "claude",
+        "dependabot",
+        "ivanmercedes",
+        "opastorello"
+      ]
+    }
+  ]
+}
