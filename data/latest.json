@@ -1,64 +1,20 @@
 {
-  "date": "2026-12-06",
-  "fetched_at": "2026-12-06T00:22:17.030951+00:00",
-  "count": 14,
+  "date": "2026-12-07",
+  "fetched_at": "2026-12-07T00:22:22.043421+00:00",
+  "count": 12,
   "repos": [
     {
-      "url": "https://github.com/Infisical/infisical",
-      "repo": "Infisical / infisical",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "language": "TypeScript",
-      "stars_today": 499,
-      "total_stars": 31966,
-      "total_forks": 2723,
+      "url": "https://github.com/Niko1221/Strata",
+      "repo": "Niko1221 / Strata",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "language": "C++",
+      "stars_today": 1170,
+      "total_stars": 53804,
+      "total_forks": 6207,
       "contributors": [
-        "varonix0",
-        "maidul98",
-        "akhilmhdh",
-        "sheensantoscapadngan"
-      ]
-    },
-    {
-      "url": "https://github.com/jundot/omlx",
-      "repo": "jundot / omlx",
-      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "language": "Python",
-      "stars_today": 81,
-      "total_stars": 24478,
-      "total_forks": 2356,
-      "contributors": [
-        "jundot",
-        "claude",
-        "cfbraun"
-      ]
-    },
-    {
-      "url": "https://github.com/unslothai/unsloth",
-      "repo": "unslothai / unsloth",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "language": "Python",
-      "stars_today": 181,
-      "total_stars": 81205,
-      "total_forks": 7675,
-      "contributors": [
-        "danielhanchen",
-        "shimmyshimmer",
-        "NilayYadav",
-        "rolandtannous"
-      ]
-    },
-    {
-      "url": "https://github.com/mattpocock/skills",
-      "repo": "mattpocock / skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars_today": 1125,
-      "total_stars": 340472,
-      "total_forks": 28890,
-      "contributors": [
-        "mattpocock",
-        "claude",
-        "gabimoncha"
+        "Niko1221",
+        "LaurentZuijdwijk",
+        "Vop3p"
       ]
     },
     {
@@ -66,9 +22,9 @@
       "repo": "bitcoin / bitcoin",
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
-      "stars_today": 307,
-      "total_stars": 91304,
-      "total_forks": 39661,
+      "stars_today": 276,
+      "total_stars": 91685,
+      "total_forks": 39717,
       "contributors": [
         "laanwj",
         "fanquake",
@@ -78,89 +34,63 @@
       ]
     },
     {
-      "url": "https://github.com/Niko1221/Strata",
-      "repo": "Niko1221 / Strata",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "language": "C++",
-      "stars_today": 804,
-      "total_stars": 51986,
-      "total_forks": 6022,
-      "contributors": [
-        "Niko1221",
-        "LaurentZuijdwijk",
-        "Vop3p"
-      ]
-    },
-    {
-      "url": "https://github.com/ggml-org/llama.cpp",
-      "repo": "ggml-org / llama.cpp",
-      "description": "LLM inference in C/C++",
-      "language": "C++",
-      "stars_today": 173,
-      "total_stars": 137632,
-      "total_forks": 26676,
-      "contributors": [
-        "ggerganov",
-        "ngxson",
-        "CISC",
-        "JohannesGaessler",
-        "slaren"
-      ]
-    },
-    {
-      "url": "https://github.com/cursor/plugins",
-      "repo": "cursor / plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "stars_today": 274,
-      "total_stars": 21892,
-      "total_forks": 2756,
-      "contributors": [
-        "cursoragent",
-        "poteto",
-        "minupalaniappan",
-        "ericzakariasson"
-      ]
-    },
-    {
-      "url": "https://github.com/thesysdev/openui",
-      "repo": "thesysdev / openui",
-      "description": "The Open Standard for Generative UI",
-      "language": "TypeScript",
-      "stars_today": 964,
-      "total_stars": 18201,
-      "total_forks": 1338,
-      "contributors": [
-        "AbhinRustagi",
-        "claude",
-        "zahlekhan"
-      ]
-    },
-    {
-      "url": "https://github.com/Alishahryar1/free-claude-code",
-      "repo": "Alishahryar1 / free-claude-code",
-      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "url": "https://github.com/andrewyng/openworker",
+      "repo": "andrewyng / openworker",
+      "description": "",
       "language": "Python",
-      "stars_today": 397,
-      "total_stars": 77263,
-      "total_forks": 12086,
+      "stars_today": 427,
+      "total_stars": 21351,
+      "total_forks": 3122,
       "contributors": [
-        "Alishahryar1",
+        "rohitprasad15",
+        "devikaverma",
         "claude",
-        "cursoragent",
-        "dependabot"
+        "rkfshakti",
+        "Ayushdevo"
       ]
     },
     {
-      "url": "https://github.com/figma/mcp-server-guide",
-      "repo": "figma / mcp-server-guide",
-      "description": "A guide on how to use the Figma MCP server",
+      "url": "https://github.com/jundot/omlx",
+      "repo": "jundot / omlx",
+      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
       "language": "Python",
-      "stars_today": 14,
-      "total_stars": 2391,
-      "total_forks": 303,
+      "stars_today": 306,
+      "total_stars": 24753,
+      "total_forks": 2423,
       "contributors": [
-        "claude"
+        "jundot",
+        "claude",
+        "cfbraun"
+      ]
+    },
+    {
+      "url": "https://github.com/jesdga95/basalt",
+      "repo": "jesdga95 / basalt",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "language": "C++",
+      "stars_today": 304,
+      "total_stars": 3397,
+      "total_forks": 614,
+      "contributors": [
+        "jesdga95",
+        "claude",
+        "giveen",
+        "xyehya"
+      ]
+    },
+    {
+      "url": "https://github.com/Infisical/infisical",
+      "repo": "Infisical / infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "language": "TypeScript",
+      "stars_today": 702,
+      "total_stars": 32575,
+      "total_forks": 2793,
+      "contributors": [
+        "varonix0",
+        "maidul98",
+        "akhilmhdh",
+        "sheensantoscapadngan"
       ]
     },
     {
@@ -168,9 +98,9 @@
       "repo": "ChromeDevTools / chrome-devtools-mcp",
       "description": "Chrome DevTools for coding agents",
       "language": "TypeScript",
-      "stars_today": 345,
-      "total_stars": 60976,
-      "total_forks": 5041,
+      "stars_today": 405,
+      "total_stars": 61336,
+      "total_forks": 5093,
       "contributors": [
         "OrKoN",
         "dependabot",
@@ -179,19 +109,46 @@
       ]
     },
     {
-      "url": "https://github.com/VoltAgent/awesome-design-md",
-      "repo": "VoltAgent / awesome-design-md",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "language": "Unknown",
-      "stars_today": 1600,
-      "total_stars": 0,
-      "total_forks": 0,
+      "url": "https://github.com/RinDig/icm-architect",
+      "repo": "RinDig / icm-architect",
+      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+      "language": "Python",
+      "stars_today": 2723,
+      "total_stars": 7280,
+      "total_forks": 634,
       "contributors": [
-        "necatiozmen",
+        "RinDig",
         "claude",
-        "omeraplak",
-        "doanbactam",
-        "LeeDoYup"
+        "cursoragent"
+      ]
+    },
+    {
+      "url": "https://github.com/unslothai/unsloth",
+      "repo": "unslothai / unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars_today": 476,
+      "total_stars": 81656,
+      "total_forks": 7730,
+      "contributors": [
+        "danielhanchen",
+        "shimmyshimmer",
+        "NilayYadav",
+        "rolandtannous"
+      ]
+    },
+    {
+      "url": "https://github.com/thesysdev/openui",
+      "repo": "thesysdev / openui",
+      "description": "The Open Standard for Generative UI",
+      "language": "TypeScript",
+      "stars_today": 1056,
+      "total_stars": 19275,
+      "total_forks": 1423,
+      "contributors": [
+        "AbhinRustagi",
+        "claude",
+        "zahlekhan"
       ]
     },
     {
@@ -199,15 +156,31 @@
       "repo": "ArnasDon / wacrm",
       "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "language": "TypeScript",
-      "stars_today": 167,
-      "total_stars": 3266,
-      "total_forks": 7355,
+      "stars_today": 357,
+      "total_stars": 3572,
+      "total_forks": 7459,
       "contributors": [
         "ArnasDon",
         "claude",
         "dependabot",
         "ivanmercedes",
         "opastorello"
+      ]
+    },
+    {
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "repo": "BitterSecurity / Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_today": 73,
+      "total_stars": 7801,
+      "total_forks": 1563,
+      "contributors": [
+        "PurpleCHOIms",
+        "NetVar1337",
+        "claude",
+        "ChazyTheBest",
+        "dependabot"
       ]
     }
   ]
