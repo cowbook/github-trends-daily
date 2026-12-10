@@ -7,6 +7,13 @@
     <language>zh-CN</language>
     
     <item>
+        <title>今日 GitHub 热搜： magnitude 成最大赢家，还有 11 个陪跑选手</title>
+        <link>https://cowbook.github.io/github-trends-daily/posts/2026-12-10.html</link>
+        <description>GitHub Trending 2026-12-10 - 12 repos, +6331 stars</description>
+        <pubDate>2026-12-10T00:00:00Z</pubDate>
+        <guid>https://cowbook.github.io/github-trends-daily/posts/2026-12-10.html</guid>
+    </item>
+    <item>
         <title>【GitHub 日报】2026-12-09：今天  chrome-devtools-mcp 最火，程序员的品味终于正常了？</title>
         <link>https://cowbook.github.io/github-trends-daily/posts/2026-12-09.html</link>
         <description>GitHub Trending 2026-12-09 - 21 repos, +7925 stars</description>
@@ -138,13 +145,6 @@
         <description>GitHub Trending 2026-11-21 - 16 repos, +11839 stars</description>
         <pubDate>2026-11-21T00:00:00Z</pubDate>
         <guid>https://cowbook.github.io/github-trends-daily/posts/2026-11-21.html</guid>
-    </item>
-    <item>
-        <title>【GitHub 日报】2026-11-20：今天  Claude-BugHunter 最火，程序员的品味终于正常了？</title>
-        <link>https://cowbook.github.io/github-trends-daily/posts/2026-11-20.html</link>
-        <description>GitHub Trending 2026-11-20 - 16 repos, +8632 stars</description>
-        <pubDate>2026-11-20T00:00:00Z</pubDate>
-        <guid>https://cowbook.github.io/github-trends-daily/posts/2026-11-20.html</guid>
     </item>
 </channel>
 </rss>

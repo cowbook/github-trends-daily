@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-10",
+  "fetched_at": "2026-12-10T00:22:53.047134+00:00",
+  "count": 12,
+  "repos": [
+    {
+      "url": "https://github.com/magnitudedev/magnitude",
+      "repo": "magnitudedev / magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars_today": 1598,
+      "total_stars": 14784,
+      "total_forks": 1244,
+      "contributors": [
+        "anerli",
+        "thrgreenwald",
+        "claude",
+        "ambikeesshh"
+      ]
+    },
+    {
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "repo": "BitterSecurity / Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_today": 601,
+      "total_stars": 9936,
+      "total_forks": 1882,
+      "contributors": [
+        "PurpleCHOIms",
+        "NetVar1337",
+        "claude",
+        "ChazyTheBest",
+        "dependabot"
+      ]
+    },
+    {
+      "url": "https://github.com/unslothai/unsloth",
+      "repo": "unslothai / unsloth",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "language": "Python",
+      "stars_today": 344,
+      "total_stars": 82861,
+      "total_forks": 7967,
+      "contributors": [
+        "danielhanchen",
+        "shimmyshimmer",
+        "NilayYadav",
+        "rolandtannous"
+      ]
+    },
+    {
+      "url": "https://github.com/hindsightai/hindsight",
+      "repo": "hindsightai / hindsight",
+      "description": "Hindsight: Agent Memory That Learns",
+      "language": "Python",
+      "stars_today": 1573,
+      "total_stars": 68339,
+      "total_forks": 8212,
+      "contributors": [
+        "nicoloboschi",
+        "benfrank241",
+        "cdbartholomew",
+        "claude"
+      ]
+    },
+    {
+      "url": "https://github.com/ruvnet/ruflo",
+      "repo": "ruvnet / ruflo",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "language": "TypeScript",
+      "stars_today": 465,
+      "total_stars": 83799,
+      "total_forks": 9887,
+      "contributors": [
+        "ruvnet",
+        "claude",
+        "rudycelekli"
+      ]
+    },
+    {
+      "url": "https://github.com/mksglu/context-mode",
+      "repo": "mksglu / context-mode",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "language": "JavaScript",
+      "stars_today": 114,
+      "total_stars": 35380,
+      "total_forks": 2439,
+      "contributors": [
+        "mksglu",
+        "claude",
+        "ipedro",
+        "ousamabenyounes"
+      ]
+    },
+    {
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "repo": "PurpleDoubleD / locally-uncensored",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "language": "TypeScript",
+      "stars_today": 504,
+      "total_stars": 6313,
+      "total_forks": 946,
+      "contributors": [
+        "claude",
+        "PurpleDoubleD",
+        "Kizerfluid",
+        "dependabot",
+        "dorengstearns"
+      ]
+    },
+    {
+      "url": "https://github.com/langbot-app/LangBot",
+      "repo": "langbot-app / LangBot",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "language": "Python",
+      "stars_today": 265,
+      "total_stars": 20600,
+      "total_forks": 1942,
+      "contributors": [
+        "RockChinQ",
+        "huanghuoguoguo",
+        "claude",
+        "dadachann"
+      ]
+    },
+    {
+      "url": "https://github.com/ethanplusai/sellbird",
+      "repo": "ethanplusai / sellbird",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "language": "Python",
+      "stars_today": 264,
+      "total_stars": 9790,
+      "total_forks": 2007,
+      "contributors": [
+        "ethanplusai",
+        "claude",
+        "thekasyap"
+      ]
+    },
+    {
+      "url": "https://github.com/rancher/rancher",
+      "repo": "rancher / rancher",
+      "description": "Complete container management platform",
+      "language": "Go",
+      "stars_today": 169,
+      "total_stars": 26368,
+      "total_forks": 3277,
+      "contributors": [
+        "ibuildthecloud",
+        "kinarashah",
+        "dramich",
+        "jakefhyde",
+        "jiaqiluo"
+      ]
+    },
+    {
+      "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+      "repo": "XiaomingX / ai-money-maker-handbook",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "language": "CSS",
+      "stars_today": 232,
+      "total_stars": 9681,
+      "total_forks": 896,
+      "contributors": [
+        "XiaomingX"
+      ]
+    },
+    {
+      "url": "https://github.com/elastic/elasticsearch",
+      "repo": "elastic / elasticsearch",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "language": "Java",
+      "stars_today": 202,
+      "total_stars": 79221,
+      "total_forks": 26185,
+      "contributors": [
+        "elasticsearchmachine",
+        "kimchy",
+        "martijnvg",
+        "nik9000",
+        "s1monw"
+      ]
+    }
+  ]
+}
