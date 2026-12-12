@@ -7,6 +7,13 @@
     <language>zh-CN</language>
     
     <item>
+        <title>【GitHub 日报】2026-12-12：今天  context-mode 最火，程序员的品味终于正常了？</title>
+        <link>https://cowbook.github.io/github-trends-daily/posts/2026-12-12.html</link>
+        <description>GitHub Trending 2026-12-12 - 15 repos, +8883 stars</description>
+        <pubDate>2026-12-12T00:00:00Z</pubDate>
+        <guid>https://cowbook.github.io/github-trends-daily/posts/2026-12-12.html</guid>
+    </item>
+    <item>
         <title>GitHub Trending 2026-12-11： LangBot 领跑，12 个项目杀入榜单</title>
         <link>https://cowbook.github.io/github-trends-daily/posts/2026-12-11.html</link>
         <description>GitHub Trending 2026-12-11 - 12 repos, +9548 stars</description>
@@ -138,13 +145,6 @@
         <description>GitHub Trending 2026-11-23 - 16 repos, +9790 stars</description>
         <pubDate>2026-11-23T00:00:00Z</pubDate>
         <guid>https://cowbook.github.io/github-trends-daily/posts/2026-11-23.html</guid>
-    </item>
-    <item>
-        <title>GitHub 2026-11-22 趋势榜： Claude-BugHunter 一骑绝尘，后面 15 个项目表示不服</title>
-        <link>https://cowbook.github.io/github-trends-daily/posts/2026-11-22.html</link>
-        <description>GitHub Trending 2026-11-22 - 16 repos, +10273 stars</description>
-        <pubDate>2026-11-22T00:00:00Z</pubDate>
-        <guid>https://cowbook.github.io/github-trends-daily/posts/2026-11-22.html</guid>
     </item>
 </channel>
 </rss>
