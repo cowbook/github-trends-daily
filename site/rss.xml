@@ -7,6 +7,13 @@
     <language>zh-CN</language>
     
     <item>
+        <title>GitHub Trending 2026-12-15： hyperframes 领跑，13 个项目杀入榜单</title>
+        <link>https://cowbook.github.io/github-trends-daily/posts/2026-12-15.html</link>
+        <description>GitHub Trending 2026-12-15 - 13 repos, +10033 stars</description>
+        <pubDate>2026-12-15T00:00:00Z</pubDate>
+        <guid>https://cowbook.github.io/github-trends-daily/posts/2026-12-15.html</guid>
+    </item>
+    <item>
         <title>GitHub 2026-12-14 趋势榜： context-mode 一骑绝尘，后面 11 个项目表示不服</title>
         <link>https://cowbook.github.io/github-trends-daily/posts/2026-12-14.html</link>
         <description>GitHub Trending 2026-12-14 - 12 repos, +6605 stars</description>
@@ -138,13 +145,6 @@
         <description>GitHub Trending 2026-11-26 - 16 repos, +12457 stars</description>
         <pubDate>2026-11-26T00:00:00Z</pubDate>
         <guid>https://cowbook.github.io/github-trends-daily/posts/2026-11-26.html</guid>
-    </item>
-    <item>
-        <title>GitHub 2026-11-25 趋势榜： Claude-BugHunter 一骑绝尘，后面 15 个项目表示不服</title>
-        <link>https://cowbook.github.io/github-trends-daily/posts/2026-11-25.html</link>
-        <description>GitHub Trending 2026-11-25 - 16 repos, +12214 stars</description>
-        <pubDate>2026-11-25T00:00:00Z</pubDate>
-        <guid>https://cowbook.github.io/github-trends-daily/posts/2026-11-25.html</guid>
     </item>
 </channel>
 </rss>

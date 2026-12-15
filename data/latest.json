@@ -1,16 +1,31 @@
 {
-  "date": "2026-12-14",
-  "fetched_at": "2026-12-14T00:26:39.152845+00:00",
-  "count": 12,
+  "date": "2026-12-15",
+  "fetched_at": "2026-12-15T00:24:48.753289+00:00",
+  "count": 13,
   "repos": [
+    {
+      "url": "https://github.com/heygen-com/hyperframes",
+      "repo": "heygen-com / hyperframes",
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "language": "TypeScript",
+      "stars_today": 1514,
+      "total_stars": 104134,
+      "total_forks": 9921,
+      "contributors": [
+        "claude",
+        "vanceingalls",
+        "jrusso1020",
+        "ukimsanov"
+      ]
+    },
     {
       "url": "https://github.com/mksglu/context-mode",
       "repo": "mksglu / context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars_today": 1059,
-      "total_stars": 39040,
-      "total_forks": 2782,
+      "stars_today": 1527,
+      "total_stars": 40308,
+      "total_forks": 2725,
       "contributors": [
         "mksglu",
         "claude",
@@ -19,31 +34,62 @@
       ]
     },
     {
-      "url": "https://github.com/DietrichGebert/ponytail",
-      "repo": "DietrichGebert / ponytail",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "language": "JavaScript",
-      "stars_today": 1316,
-      "total_stars": 211934,
-      "total_forks": 12775,
+      "url": "https://github.com/abhinavxd/libredesk",
+      "repo": "abhinavxd / libredesk",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "language": "Go",
+      "stars_today": 768,
+      "total_stars": 4958,
+      "total_forks": 697,
       "contributors": [
-        "DietrichGebert",
-        "claude",
-        "ousamabenyounes",
-        "Lakshya77089",
-        "dhedhialy"
+        "abhinavxd",
+        "dependabot",
+        "csr4422",
+        "jleroy",
+        "Gumbraise"
       ]
     },
     {
-      "url": "https://github.com/cloudflare/security-audit-skill",
-      "repo": "cloudflare / security-audit-skill",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "language": "JavaScript",
-      "stars_today": 820,
-      "total_stars": 87027,
-      "total_forks": 6384,
+      "url": "https://github.com/horizon-rust/horizon",
+      "repo": "horizon-rust / horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars_today": 85,
+      "total_stars": 12878,
+      "total_forks": 2510,
       "contributors": [
-        "CooperSheroy"
+        "ludovic111",
+        "claude",
+        "rdbtCVS",
+        "kacpherek",
+        "codex"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/skills",
+      "repo": "openai / skills",
+      "description": "Skills Catalog for Codex",
+      "language": "Python",
+      "stars_today": 95,
+      "total_stars": 29850,
+      "total_forks": 2230,
+      "contributors": [
+        "quuu"
+      ]
+    },
+    {
+      "url": "https://github.com/Alishahryar1/free-claude-code",
+      "repo": "Alishahryar1 / free-claude-code",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "language": "Python",
+      "stars_today": 496,
+      "total_stars": 80006,
+      "total_forks": 12458,
+      "contributors": [
+        "Alishahryar1",
+        "claude",
+        "cursoragent",
+        "dependabot"
       ]
     },
     {
@@ -51,43 +97,14 @@
       "repo": "twobirdsfly / Hentai-Park",
       "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
       "language": "TypeScript",
-      "stars_today": 1646,
-      "total_stars": 11612,
-      "total_forks": 1505,
+      "stars_today": 3377,
+      "total_stars": 14914,
+      "total_forks": 1813,
       "contributors": [
         "twobirdsfly",
+        "GdUniverse",
         "claude",
-        "wym572",
-        "rangerTao"
-      ]
-    },
-    {
-      "url": "https://github.com/koala73/worldmonitor",
-      "repo": "koala73 / worldmonitor",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "language": "TypeScript",
-      "stars_today": 604,
-      "total_stars": 94150,
-      "total_forks": 14944,
-      "contributors": [
-        "koala73",
-        "claude",
-        "cursoragent",
-        "SebastienMelki"
-      ]
-    },
-    {
-      "url": "https://github.com/KeygraphHQ/shannon",
-      "repo": "KeygraphHQ / shannon",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "language": "TypeScript",
-      "stars_today": 83,
-      "total_stars": 53392,
-      "total_forks": 6430,
-      "contributors": [
-        "ajmallesh",
-        "claude",
-        "keygraphVarun"
+        "wym572"
       ]
     },
     {
@@ -95,9 +112,9 @@
       "repo": "AlexsJones / llmfit",
       "description": "Hundreds of models &amp; providers. One command to find what runs on your hardware.",
       "language": "Rust",
-      "stars_today": 202,
-      "total_stars": 40178,
-      "total_forks": 2759,
+      "stars_today": 547,
+      "total_stars": 40741,
+      "total_forks": 2932,
       "contributors": [
         "AlexsJones",
         "claude",
@@ -105,13 +122,27 @@
       ]
     },
     {
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "repo": "KeygraphHQ / shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars_today": 673,
+      "total_stars": 54058,
+      "total_forks": 6632,
+      "contributors": [
+        "ajmallesh",
+        "claude",
+        "keygraphVarun"
+      ]
+    },
+    {
       "url": "https://github.com/NousResearch/hermes-agent",
       "repo": "NousResearch / hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars_today": 576,
-      "total_stars": 271657,
-      "total_forks": 62434,
+      "stars_today": 671,
+      "total_stars": 272288,
+      "total_forks": 62510,
       "contributors": [
         "teknium1",
         "kshitijk4poor",
@@ -121,62 +152,47 @@
       ]
     },
     {
-      "url": "https://github.com/shiyu-coder/Kronos",
-      "repo": "shiyu-coder / Kronos",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "language": "Python",
-      "stars_today": 67,
-      "total_stars": 49059,
-      "total_forks": 8197,
+      "url": "https://github.com/qbittorrent/qBittorrent",
+      "repo": "qbittorrent / qBittorrent",
+      "description": "qBittorrent BitTorrent client",
+      "language": "C++",
+      "stars_today": 45,
+      "total_stars": 42597,
+      "total_forks": 5160,
       "contributors": [
-        "Luciferbobo",
-        "AnMakc",
-        "randyy179"
+        "Chocobo1",
+        "sledgehammer999",
+        "glassez",
+        "Piccirello",
+        "zeule"
       ]
     },
     {
-      "url": "https://github.com/MervinPraison/PraisonAI",
-      "repo": "MervinPraison / PraisonAI",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "language": "Python",
-      "stars_today": 31,
-      "total_stars": 10281,
-      "total_forks": 1902,
+      "url": "https://github.com/openai/openai-cookbook",
+      "repo": "openai / openai-cookbook",
+      "description": "Examples and guides for using the OpenAI API",
+      "language": "Jupyter Notebook",
+      "stars_today": 61,
+      "total_stars": 78117,
+      "total_forks": 13252,
       "contributors": [
-        "MervinPraison",
-        "claude",
-        "claude"
+        "simonpfish",
+        "logankilpatrick"
       ]
     },
     {
-      "url": "https://github.com/antoniaci/blackbird",
-      "repo": "antoniaci / blackbird",
-      "description": "An OSINT tool to search for accounts by username and email in social networks.",
-      "language": "Python",
-      "stars_today": 67,
-      "total_stars": 10851,
-      "total_forks": 1663,
+      "url": "https://github.com/Genymobile/scrcpy",
+      "repo": "Genymobile / scrcpy",
+      "description": "Display and control your Android device",
+      "language": "C",
+      "stars_today": 174,
+      "total_stars": 157781,
+      "total_forks": 14511,
       "contributors": [
-        "antoniaci",
-        "Pandede",
-        "yutodadil",
-        "tr33n"
-      ]
-    },
-    {
-      "url": "https://github.com/abhinavxd/libredesk",
-      "repo": "abhinavxd / libredesk",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "language": "Go",
-      "stars_today": 134,
-      "total_stars": 4192,
-      "total_forks": 531,
-      "contributors": [
-        "abhinavxd",
-        "dependabot",
-        "csr4422",
-        "jleroy",
-        "Gumbraise"
+        "rom1v",
+        "npes87184",
+        "brunoais",
+        "DavidEide"
       ]
     }
   ]
