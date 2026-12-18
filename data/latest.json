@@ -1,48 +1,32 @@
 {
-  "date": "2026-12-17",
-  "fetched_at": "2026-12-17T00:17:42.582007+00:00",
-  "count": 12,
+  "date": "2026-12-18",
+  "fetched_at": "2026-12-18T00:18:41.391075+00:00",
+  "count": 11,
   "repos": [
     {
       "url": "https://github.com/openai/plugins",
       "repo": "openai / plugins",
       "description": "OpenAI Plugins",
       "language": "JavaScript",
-      "stars_today": 620,
-      "total_stars": 10076,
-      "total_forks": 1250,
+      "stars_today": 1248,
+      "total_stars": 11222,
+      "total_forks": 1338,
       "contributors": [
         "Aismit"
       ]
     },
     {
-      "url": "https://github.com/danieldaeschle/rusty-teams",
-      "repo": "danieldaeschle / rusty-teams",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "language": "Rust",
-      "stars_today": 825,
-      "total_stars": 2602,
-      "total_forks": 283,
+      "url": "https://github.com/mattpocock/skills",
+      "repo": "mattpocock / skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_today": 1347,
+      "total_stars": 350832,
+      "total_forks": 29743,
       "contributors": [
-        "danieldaeschle",
+        "mattpocock",
         "claude",
-        "d0dg3r",
-        "sedax90"
-      ]
-    },
-    {
-      "url": "https://github.com/heygen-com/hyperframes",
-      "repo": "heygen-com / hyperframes",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "language": "TypeScript",
-      "stars_today": 2118,
-      "total_stars": 108542,
-      "total_forks": 10133,
-      "contributors": [
-        "claude",
-        "jrusso1020",
-        "vanceingalls",
-        "ukimsanov"
+        "gabimoncha"
       ]
     },
     {
@@ -50,9 +34,9 @@
       "repo": "shanraisshan / claude-code-best-practice",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "language": "HTML",
-      "stars_today": 753,
-      "total_stars": 71266,
-      "total_forks": 7021,
+      "stars_today": 1265,
+      "total_stars": 72493,
+      "total_forks": 7099,
       "contributors": [
         "claude",
         "shanraisshan",
@@ -62,93 +46,63 @@
       ]
     },
     {
-      "url": "https://github.com/mattpocock/skills",
-      "repo": "mattpocock / skills",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "language": "Shell",
-      "stars_today": 1313,
-      "total_stars": 349569,
-      "total_forks": 29647,
-      "contributors": [
-        "mattpocock",
-        "claude",
-        "gabimoncha"
-      ]
-    },
-    {
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "repo": "BitterSecurity / Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "repo": "google-gemini / gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "language": "Python",
-      "stars_today": 2614,
-      "total_stars": 17908,
-      "total_forks": 3099,
+      "stars_today": 265,
+      "total_stars": 5940,
+      "total_forks": 641,
       "contributors": [
-        "PurpleCHOIms",
-        "NetVar1337",
-        "claude",
-        "ChazyTheBest",
-        "dependabot"
+        "philschmid",
+        "markmcd",
+        "thorwebdev"
       ]
     },
     {
-      "url": "https://github.com/Zaneris/passenger",
-      "repo": "Zaneris / passenger",
-      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "language": "C#",
-      "stars_today": 523,
-      "total_stars": 1886,
-      "total_forks": 136,
-      "contributors": [
-        "claude",
-        "Zaneris",
-        "CXRommel",
-        "MangoDevx"
-      ]
-    },
-    {
-      "url": "https://github.com/horizon-rust/horizon",
-      "repo": "horizon-rust / horizon",
-      "description": "Minecraft 26.3 rewritten in Rust.",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "repo": "danieldaeschle / rusty-teams",
+      "description": "A fast, native Microsoft Teams chat client.",
       "language": "Rust",
-      "stars_today": 1040,
-      "total_stars": 14805,
-      "total_forks": 2517,
+      "stars_today": 670,
+      "total_stars": 3055,
+      "total_forks": 325,
       "contributors": [
-        "ludovic111",
+        "danieldaeschle",
         "claude",
-        "rdbtCVS",
-        "kacpherek",
-        "levzzz5154"
+        "d0dg3r",
+        "sedax90"
       ]
     },
     {
-      "url": "https://github.com/jamwithai/production-agentic-rag-course",
-      "repo": "jamwithai / production-agentic-rag-course",
-      "description": "",
-      "language": "Python",
-      "stars_today": 173,
-      "total_stars": 10886,
-      "total_forks": 2353,
+      "url": "https://github.com/gofiber/fiber",
+      "repo": "gofiber / fiber",
+      "description": "⚡️ Express inspired web framework written in Go",
+      "language": "Go",
+      "stars_today": 385,
+      "total_stars": 40969,
+      "total_forks": 2250,
       "contributors": [
-        "shantanu156",
-        "MubashirAziz1"
+        "ReneWerner87",
+        "Fenny",
+        "gaby",
+        "claude"
       ]
     },
     {
-      "url": "https://github.com/vllm-project/vllm-ascend",
-      "repo": "vllm-project / vllm-ascend",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "url": "https://github.com/commaai/openpilot",
+      "repo": "commaai / openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
       "language": "Python",
-      "stars_today": 6,
-      "total_stars": 3358,
-      "total_forks": 3055,
+      "stars_today": 218,
+      "total_stars": 65312,
+      "total_forks": 11575,
       "contributors": [
-        "wangxiyuan",
-        "zhangxinyuehfad",
-        "Potabk",
-        "MengqingCao",
-        "MrZ20"
+        "adeebshihadeh",
+        "sshane",
+        "deanlee",
+        "pd0wm",
+        "haraschax"
       ]
     },
     {
@@ -156,9 +110,9 @@
       "repo": "aquasecurity / trivy",
       "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
       "language": "Go",
-      "stars_today": 48,
-      "total_stars": 40479,
-      "total_forks": 1063,
+      "stars_today": 369,
+      "total_stars": 40804,
+      "total_forks": 1081,
       "contributors": [
         "knqyf263",
         "DmitriyLewen",
@@ -168,18 +122,50 @@
       ]
     },
     {
-      "url": "https://github.com/gofiber/fiber",
-      "repo": "gofiber / fiber",
-      "description": "⚡️ Express inspired web framework written in Go",
-      "language": "Go",
-      "stars_today": 33,
-      "total_stars": 40670,
-      "total_forks": 2231,
+      "url": "https://github.com/Zaneris/passenger",
+      "repo": "Zaneris / passenger",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "language": "C#",
+      "stars_today": 386,
+      "total_stars": 2151,
+      "total_forks": 150,
       "contributors": [
-        "ReneWerner87",
-        "Fenny",
-        "gaby",
-        "claude"
+        "claude",
+        "Zaneris",
+        "CXRommel",
+        "MangoDevx"
+      ]
+    },
+    {
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "repo": "BitterSecurity / Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_today": 1419,
+      "total_stars": 19164,
+      "total_forks": 3249,
+      "contributors": [
+        "PurpleCHOIms",
+        "NetVar1337",
+        "claude",
+        "ChazyTheBest",
+        "dependabot"
+      ]
+    },
+    {
+      "url": "https://github.com/obra/superpowers",
+      "repo": "obra / superpowers",
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "language": "Shell",
+      "stars_today": 571,
+      "total_stars": 339775,
+      "total_forks": 30256,
+      "contributors": [
+        "obra",
+        "arittr",
+        "claude",
+        "clkao",
+        "arimu1"
       ]
     }
   ]
