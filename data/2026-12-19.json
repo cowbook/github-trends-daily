@@ -1,0 +1,204 @@
+{
+  "date": "2026-12-19",
+  "fetched_at": "2026-12-19T00:17:43.400686+00:00",
+  "count": 13,
+  "repos": [
+    {
+      "url": "https://github.com/mattpocock/skills",
+      "repo": "mattpocock / skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_today": 1243,
+      "total_stars": 352032,
+      "total_forks": 29848,
+      "contributors": [
+        "mattpocock",
+        "claude",
+        "gabimoncha"
+      ]
+    },
+    {
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx / cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars_today": 677,
+      "total_stars": 4001,
+      "total_forks": 274,
+      "contributors": [
+        "claude",
+        "Leonxlnx",
+        "ThomasKirst",
+        "mogheess"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/plugins",
+      "repo": "openai / plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars_today": 1136,
+      "total_stars": 11998,
+      "total_forks": 1402,
+      "contributors": [
+        "Aismit"
+      ]
+    },
+    {
+      "url": "https://github.com/php/php-src",
+      "repo": "php / php-src",
+      "description": "The PHP Interpreter",
+      "language": "C",
+      "stars_today": 24,
+      "total_stars": 41981,
+      "total_forks": 8563,
+      "contributors": [
+        "dstogov",
+        "nikic",
+        "weltling",
+        "cmb69",
+        "iliaal"
+      ]
+    },
+    {
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "repo": "google-gemini / gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars_today": 718,
+      "total_stars": 6572,
+      "total_forks": 677,
+      "contributors": [
+        "philschmid",
+        "markmcd",
+        "thorwebdev"
+      ]
+    },
+    {
+      "url": "https://github.com/commaai/openpilot",
+      "repo": "commaai / openpilot",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "language": "Python",
+      "stars_today": 719,
+      "total_stars": 65835,
+      "total_forks": 11615,
+      "contributors": [
+        "adeebshihadeh",
+        "sshane",
+        "deanlee",
+        "pd0wm",
+        "haraschax"
+      ]
+    },
+    {
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "repo": "shanraisshan / claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars_today": 1184,
+      "total_stars": 73558,
+      "total_forks": 7145,
+      "contributors": [
+        "claude",
+        "shanraisshan",
+        "claude",
+        "neutmute",
+        "shayangd"
+      ]
+    },
+    {
+      "url": "https://github.com/obra/superpowers",
+      "repo": "obra / superpowers",
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "language": "Shell",
+      "stars_today": 712,
+      "total_stars": 340429,
+      "total_forks": 30301,
+      "contributors": [
+        "obra",
+        "arittr",
+        "claude",
+        "clkao",
+        "arimu1"
+      ]
+    },
+    {
+      "url": "https://github.com/unitycatalog/unitycatalog",
+      "repo": "unitycatalog / unitycatalog",
+      "description": "Open, Multi-modal Catalog for Data &amp; AI",
+      "language": "Java",
+      "stars_today": 68,
+      "total_stars": 4008,
+      "total_forks": 753,
+      "contributors": [
+        "maharanay22",
+        "BenWilson2",
+        "timothyw553",
+        "tdas"
+      ]
+    },
+    {
+      "url": "https://github.com/fastrepl/anarlog",
+      "repo": "fastrepl / anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars_today": 24,
+      "total_stars": 10554,
+      "total_forks": 884,
+      "contributors": [
+        "yujonglee",
+        "ComputelessComputer",
+        "duckduckhero",
+        "cursoragent"
+      ]
+    },
+    {
+      "url": "https://github.com/aquasecurity/trivy",
+      "repo": "aquasecurity / trivy",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "language": "Go",
+      "stars_today": 323,
+      "total_stars": 41095,
+      "total_forks": 1090,
+      "contributors": [
+        "knqyf263",
+        "DmitriyLewen",
+        "dependabot",
+        "nikpivkin",
+        "simar7"
+      ]
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm-ascend",
+      "repo": "vllm-project / vllm-ascend",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "language": "Python",
+      "stars_today": 22,
+      "total_stars": 3507,
+      "total_forks": 3081,
+      "contributors": [
+        "wangxiyuan",
+        "zhangxinyuehfad",
+        "Potabk",
+        "MengqingCao",
+        "MrZ20"
+      ]
+    },
+    {
+      "url": "https://github.com/NVIDIA/physicsnemo",
+      "repo": "NVIDIA / physicsnemo",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "language": "Python",
+      "stars_today": 38,
+      "total_stars": 3813,
+      "total_forks": 892,
+      "contributors": [
+        "peterdsharpe",
+        "ktangsali",
+        "coreyjadams",
+        "mnabian",
+        "CharlelieLrt"
+      ]
+    }
+  ]
+}
