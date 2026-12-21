@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-21",
+  "fetched_at": "2026-12-21T00:21:17.448670+00:00",
+  "count": 14,
+  "repos": [
+    {
+      "url": "https://github.com/google/GNM",
+      "repo": "google / GNM",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "language": "Python",
+      "stars_today": 1240,
+      "total_stars": 4206,
+      "total_forks": 387,
+      "contributors": [
+        "gaspardzoss",
+        "bednarikjan",
+        "alexanderwaldin",
+        "winbergs"
+      ]
+    },
+    {
+      "url": "https://github.com/HiveForensics-AI/knolo-core",
+      "repo": "HiveForensics-AI / knolo-core",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "language": "JavaScript",
+      "stars_today": 327,
+      "total_stars": 800,
+      "total_forks": 316,
+      "contributors": [
+        "The3seus",
+        "HiveForensicsAI",
+        "newgodev",
+        "mahdikarray"
+      ]
+    },
+    {
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "repo": "Leonxlnx / cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars_today": 1369,
+      "total_stars": 6851,
+      "total_forks": 451,
+      "contributors": [
+        "claude",
+        "Leonxlnx",
+        "ThomasKirst",
+        "mogheess"
+      ]
+    },
+    {
+      "url": "https://github.com/ag-ui-protocol/ag-ui",
+      "repo": "ag-ui-protocol / ag-ui",
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "language": "TypeScript",
+      "stars_today": 57,
+      "total_stars": 23338,
+      "total_forks": 2064,
+      "contributors": [
+        "ranst91",
+        "contextablemark",
+        "mme",
+        "claude",
+        "jpr5"
+      ]
+    },
+    {
+      "url": "https://github.com/1jehuang/jcode",
+      "repo": "1jehuang / jcode",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "language": "Rust",
+      "stars_today": 180,
+      "total_stars": 23047,
+      "total_forks": 2728,
+      "contributors": [
+        "1jehuang",
+        "claude",
+        "SiavZ"
+      ]
+    },
+    {
+      "url": "https://github.com/antirez/ds4",
+      "repo": "antirez / ds4",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "language": "C",
+      "stars_today": 202,
+      "total_stars": 25045,
+      "total_forks": 2459,
+      "contributors": [
+        "antirez",
+        "kernelpool",
+        "claude",
+        "kyuz0",
+        "ivanfioravanti"
+      ]
+    },
+    {
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "repo": "sickn33 / agentic-awesome-skills",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "language": "Python",
+      "stars_today": 613,
+      "total_stars": 52761,
+      "total_forks": 7646,
+      "contributors": [
+        "sickn33",
+        "sck000",
+        "WHOISABHISHEKADHIKARI",
+        "claude"
+      ]
+    },
+    {
+      "url": "https://github.com/google-research/harness2",
+      "repo": "google-research / harness2",
+      "description": "",
+      "language": "Python",
+      "stars_today": 352,
+      "total_stars": 30897,
+      "total_forks": 3076,
+      "contributors": [
+        "rux001",
+        "rudycelekli",
+        "cuizy3",
+        "leo922oel",
+        "anmolg1997"
+      ]
+    },
+    {
+      "url": "https://github.com/SnailSploit/Claude-Red",
+      "repo": "SnailSploit / Claude-Red",
+      "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
+      "language": "Python",
+      "stars_today": 188,
+      "total_stars": 12952,
+      "total_forks": 1840,
+      "contributors": [
+        "SnailSploit",
+        "claude",
+        "halilkirazkaya",
+        "LvL23HT"
+      ]
+    },
+    {
+      "url": "https://github.com/fastrepl/anarlog",
+      "repo": "fastrepl / anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars_today": 533,
+      "total_stars": 11760,
+      "total_forks": 940,
+      "contributors": [
+        "yujonglee",
+        "ComputelessComputer",
+        "duckduckhero",
+        "cursoragent"
+      ]
+    },
+    {
+      "url": "https://github.com/immich-app/immich",
+      "repo": "immich-app / immich",
+      "description": "High performance self-hosted photo and video management solution.",
+      "language": "TypeScript",
+      "stars_today": 682,
+      "total_stars": 122957,
+      "total_forks": 7980,
+      "contributors": [
+        "alextran1502",
+        "jrasm91",
+        "renovate",
+        "danieldietzler",
+        "mertalev"
+      ]
+    },
+    {
+      "url": "https://github.com/openhackai/OpenHack",
+      "repo": "openhackai / OpenHack",
+      "description": "The #1 Open Source Pentest Harness",
+      "language": "TypeScript",
+      "stars_today": 511,
+      "total_stars": 2935,
+      "total_forks": 538,
+      "contributors": [
+        "ananay",
+        "claude"
+      ]
+    },
+    {
+      "url": "https://github.com/ZigZagBoi1/V14.00-v14.23-Research",
+      "repo": "ZigZagBoi1 / V14.00-v14.23-Research",
+      "description": "Open-source PS5 14.00 Kernal R/W V14.00-14.23 jailbreak research. Kernel R/W Is Complete. Clone it and build your own.",
+      "language": "Assembly",
+      "stars_today": 42,
+      "total_stars": 930,
+      "total_forks": 177,
+      "contributors": [
+        "ng643",
+        "ZigZagBoi1",
+        "ArjunD717",
+        "4TheDoctor",
+        "claude"
+      ]
+    },
+    {
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "repo": "debpalash / VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.",
+      "language": "Python",
+      "stars_today": 659,
+      "total_stars": 131478,
+      "total_forks": 14813,
+      "contributors": [
+        "debpalash",
+        "velixio",
+        "claude",
+        "DeryFerd",
+        "kevin9327"
+      ]
+    }
+  ]
+}
