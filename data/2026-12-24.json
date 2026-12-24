@@ -1,0 +1,361 @@
+{
+  "date": "2026-12-24",
+  "fetched_at": "2026-12-24T00:18:31.875076+00:00",
+  "count": 23,
+  "repos": [
+    {
+      "url": "https://github.com/mlflow/mlflow",
+      "repo": "mlflow / mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "language": "Python",
+      "stars_today": 14,
+      "total_stars": 29414,
+      "total_forks": 6797,
+      "contributors": [
+        "harupy",
+        "claude",
+        "Copilot"
+      ]
+    },
+    {
+      "url": "https://github.com/pydantic/pydantic",
+      "repo": "pydantic / pydantic",
+      "description": "Data validation using Python type hints",
+      "language": "Python",
+      "stars_today": 34,
+      "total_stars": 30114,
+      "total_forks": 3400,
+      "contributors": [
+        "samuelcolvin",
+        "Viicos",
+        "dependabot",
+        "dmontagu"
+      ]
+    },
+    {
+      "url": "https://github.com/apache/kafka",
+      "repo": "apache / kafka",
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "language": "Java",
+      "stars_today": 17,
+      "total_stars": 34435,
+      "total_forks": 15789,
+      "contributors": [
+        "mjsax",
+        "ijuma",
+        "hachikuji",
+        "dajac",
+        "guozhangwang"
+      ]
+    },
+    {
+      "url": "https://github.com/solidjs/solid",
+      "repo": "solidjs / solid",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "language": "TypeScript",
+      "stars_today": 1,
+      "total_stars": 37176,
+      "total_forks": 1262,
+      "contributors": [
+        "ryansolid",
+        "cursoragent",
+        "claude",
+        "brenelz"
+      ]
+    },
+    {
+      "url": "https://github.com/sveltejs/svelte",
+      "repo": "sveltejs / svelte",
+      "description": "web development for the rest of us",
+      "language": "JavaScript",
+      "stars_today": 24,
+      "total_stars": 90218,
+      "total_forks": 5479,
+      "contributors": [
+        "dummdidumm",
+        "Conduitry",
+        "trueadm"
+      ]
+    },
+    {
+      "url": "https://github.com/golang/go",
+      "repo": "golang / go",
+      "description": "The Go programming language",
+      "language": "Go",
+      "stars_today": 45,
+      "total_stars": 138387,
+      "total_forks": 19617,
+      "contributors": [
+        "rsc",
+        "griesemer",
+        "robpike",
+        "ianlancetaylor",
+        "bradfitz"
+      ]
+    },
+    {
+      "url": "https://github.com/dmlc/xgboost",
+      "repo": "dmlc / xgboost",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library, for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "language": "C++",
+      "stars_today": 5,
+      "total_stars": 29152,
+      "total_forks": 9045,
+      "contributors": [
+        "trivialfis",
+        "tqchen",
+        "chyunsu3",
+        "RAMitchell",
+        "pommedeterresautee"
+      ]
+    },
+    {
+      "url": "https://github.com/vllm-project/vllm",
+      "repo": "vllm-project / vllm",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "language": "Python",
+      "stars_today": 55,
+      "total_stars": 99410,
+      "total_forks": 26711,
+      "contributors": [
+        "claude",
+        "DarkLight1337",
+        "codex",
+        "mgoin"
+      ]
+    },
+    {
+      "url": "https://github.com/n8n-io/n8n",
+      "repo": "n8n-io / n8n",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "language": "TypeScript",
+      "stars_today": 139,
+      "total_stars": 215118,
+      "total_forks": 61963,
+      "contributors": [
+        "janober",
+        "claude",
+        "ivov",
+        "netroy",
+        "RicardoE105"
+      ]
+    },
+    {
+      "url": "https://github.com/electron/electron",
+      "repo": "electron / electron",
+      "description": "Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "language": "C++",
+      "stars_today": 17,
+      "total_stars": 124501,
+      "total_forks": 18019,
+      "contributors": [
+        "zcbenz",
+        "kevinsawicki",
+        "codebytere",
+        "MarshallOfSound",
+        "nornagon"
+      ]
+    },
+    {
+      "url": "https://github.com/eslint/eslint",
+      "repo": "eslint / eslint",
+      "description": "Find and fix problems in your JavaScript code.",
+      "language": "JavaScript",
+      "stars_today": 4,
+      "total_stars": 27772,
+      "total_forks": 5239,
+      "contributors": [
+        "nzakas",
+        "mdjermanovic",
+        "ilyavolodin",
+        "mysticatea"
+      ]
+    },
+    {
+      "url": "https://github.com/ruvnet/RuView",
+      "repo": "ruvnet / RuView",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "language": "Rust",
+      "stars_today": 649,
+      "total_stars": 110035,
+      "total_forks": 14178,
+      "contributors": [
+        "ruvnet",
+        "claude",
+        "aepod",
+        "dependabot"
+      ]
+    },
+    {
+      "url": "https://github.com/gohugoio/hugo",
+      "repo": "gohugoio / hugo",
+      "description": "The world’s fastest framework for building websites.",
+      "language": "Go",
+      "stars_today": 14,
+      "total_stars": 90849,
+      "total_forks": 8493,
+      "contributors": [
+        "bep",
+        "dependabot",
+        "jmooring",
+        "spf13",
+        "anthonyfok"
+      ]
+    },
+    {
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "repo": "nextlevelbuilder / ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars_today": 1249,
+      "total_stars": 168510,
+      "total_forks": 17601,
+      "contributors": [
+        "claude",
+        "viettranx",
+        "mrgoonie",
+        "fivvvvvv"
+      ]
+    },
+    {
+      "url": "https://github.com/mongodb/mongo",
+      "repo": "mongodb / mongo",
+      "description": "The MongoDB Database",
+      "language": "C++",
+      "stars_today": 7,
+      "total_stars": 28772,
+      "total_forks": 5879,
+      "contributors": [
+        "erh",
+        "dwight",
+        "benety",
+        "astaple",
+        "RedBeard0531"
+      ]
+    },
+    {
+      "url": "https://github.com/keycloak/keycloak",
+      "repo": "keycloak / keycloak",
+      "description": "Open Source Identity and Access Management For Modern Applications and Services",
+      "language": "Java",
+      "stars_today": 23,
+      "total_stars": 38570,
+      "total_forks": 9415,
+      "contributors": [
+        "stianst",
+        "dependabot",
+        "patriot1burke",
+        "mposolda",
+        "edewit"
+      ]
+    },
+    {
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "repo": "kalil0321 / reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars_today": 851,
+      "total_stars": 8574,
+      "total_forks": 852,
+      "contributors": [
+        "kalil0321",
+        "claude",
+        "johnson020202",
+        "cursoragent",
+        "itzzdev09"
+      ]
+    },
+    {
+      "url": "https://github.com/NVIDIA/NOCA",
+      "repo": "NVIDIA / NOCA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "language": "Python",
+      "stars_today": 2957,
+      "total_stars": 11144,
+      "total_forks": 924,
+      "contributors": [
+        "samsat701",
+        "abhipi",
+        "ljoenvidia",
+        "sanjsomayajula"
+      ]
+    },
+    {
+      "url": "https://github.com/earendil-works/pi",
+      "repo": "earendil-works / pi",
+      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+      "language": "TypeScript",
+      "stars_today": 526,
+      "total_stars": 128959,
+      "total_forks": 16761,
+      "contributors": [
+        "badlogic",
+        "mitsuhiko",
+        "christianklotz",
+        "davidbrai",
+        "cristinaponcela"
+      ]
+    },
+    {
+      "url": "https://github.com/appwrite/appwrite",
+      "repo": "appwrite / appwrite",
+      "description": "The open-source cloud for agents &amp; devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+      "language": "TypeScript",
+      "stars_today": 34,
+      "total_stars": 59209,
+      "total_forks": 5940,
+      "contributors": [
+        "ChiragAgg5k",
+        "eldadfux",
+        "abnegate",
+        "claude",
+        "HarshMN2345"
+      ]
+    },
+    {
+      "url": "https://github.com/alibaba/open-code-review",
+      "repo": "alibaba / open-code-review",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.",
+      "language": "Go",
+      "stars_today": 414,
+      "total_stars": 60350,
+      "total_forks": 4677,
+      "contributors": [
+        "lizhengfeng101",
+        "chethanuk",
+        "Qiyuanqiii"
+      ]
+    },
+    {
+      "url": "https://github.com/mrdoob/three.js",
+      "repo": "mrdoob / three.js",
+      "description": "JavaScript 3D Library.",
+      "language": "JavaScript",
+      "stars_today": 150,
+      "total_stars": 122270,
+      "total_forks": 122270,
+      "contributors": [
+        "mrdoob",
+        "Mugen87",
+        "sunag",
+        "alteredq",
+        "WestLangley"
+      ]
+    },
+    {
+      "url": "https://github.com/evanw/esbuild",
+      "repo": "evanw / esbuild",
+      "description": "An extremely fast bundler for the web",
+      "language": "Go",
+      "stars_today": 4,
+      "total_stars": 40302,
+      "total_forks": 1446,
+      "contributors": [
+        "evanw",
+        "rtsao",
+        "jridgewell",
+        "viankakrisna"
+      ]
+    }
+  ]
+}
