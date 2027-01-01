@@ -1,31 +1,16 @@
 {
-  "date": "2026-12-31",
-  "fetched_at": "2026-12-31T00:18:42.963741+00:00",
-  "count": 16,
+  "date": "2027-01-01",
+  "fetched_at": "2027-01-01T00:21:22.818449+00:00",
+  "count": 11,
   "repos": [
-    {
-      "url": "https://github.com/cursor/plugins",
-      "repo": "cursor / plugins",
-      "description": "Cursor plugin specification and official plugins",
-      "language": "TypeScript",
-      "stars_today": 2574,
-      "total_stars": 32638,
-      "total_forks": 3446,
-      "contributors": [
-        "cursoragent",
-        "poteto",
-        "sahasravellanki1",
-        "minupalaniappan"
-      ]
-    },
     {
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "repo": "0x0funky / agent-sprite-forge",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "language": "Python",
-      "stars_today": 2326,
-      "total_stars": 14752,
-      "total_forks": 1188,
+      "stars_today": 1260,
+      "total_stars": 15932,
+      "total_forks": 1290,
       "contributors": [
         "0x0funky",
         "claude",
@@ -39,9 +24,9 @@
       "repo": "mattpocock / skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars_today": 1689,
-      "total_stars": 362367,
-      "total_forks": 30641,
+      "stars_today": 1489,
+      "total_stars": 363589,
+      "total_forks": 30739,
       "contributors": [
         "mattpocock",
         "claude",
@@ -50,94 +35,17 @@
       ]
     },
     {
-      "url": "https://github.com/OpenBMB/VoxCPM",
-      "repo": "OpenBMB / VoxCPM",
-      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-      "language": "Python",
-      "stars_today": 495,
-      "total_stars": 46687,
-      "total_forks": 5283,
+      "url": "https://github.com/KeygraphHQ/shannon",
+      "repo": "KeygraphHQ / shannon",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "language": "TypeScript",
+      "stars_today": 207,
+      "total_stars": 55995,
+      "total_forks": 6610,
       "contributors": [
-        "a710128",
-        "bcsdcox",
-        "liuxin99",
-        "VoxInstruct"
-      ]
-    },
-    {
-      "url": "https://github.com/pbakaus/impeccable",
-      "repo": "pbakaus / impeccable",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "language": "Rust",
-      "stars_today": 1065,
-      "total_stars": 133991,
-      "total_forks": 8203,
-      "contributors": [
-        "pbakaus",
+        "ajmallesh",
         "claude",
-        "abdulwahabone",
-        "cursoragent"
-      ]
-    },
-    {
-      "url": "https://github.com/BitterSecurity/Decepticon",
-      "repo": "BitterSecurity / Decepticon",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "language": "Python",
-      "stars_today": 2052,
-      "total_stars": 32076,
-      "total_forks": 5642,
-      "contributors": [
-        "PurpleCHOIms",
-        "NetVar1337",
-        "cursoragent",
-        "claude",
-        "cursor"
-      ]
-    },
-    {
-      "url": "https://github.com/infiniflow/ragflow",
-      "repo": "infiniflow / ragflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "language": "Go",
-      "stars_today": 635,
-      "total_stars": 97201,
-      "total_forks": 11915,
-      "contributors": [
-        "cike8899",
-        "KevinHuSh",
-        "chanx88",
-        "wangq8"
-      ]
-    },
-    {
-      "url": "https://github.com/thisnick/agent-wechat",
-      "repo": "thisnick / agent-wechat",
-      "description": "Paused. Updates: thisnick.me/updates",
-      "language": "HTML",
-      "stars_today": 1024,
-      "total_stars": 5775,
-      "total_forks": 2331,
-      "contributors": [
-        "thisnick",
-        "claude",
-        "teest114514"
-      ]
-    },
-    {
-      "url": "https://github.com/coreyhaines31/marketingskills",
-      "repo": "coreyhaines31 / marketingskills",
-      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "language": "JavaScript",
-      "stars_today": 313,
-      "total_stars": 69913,
-      "total_forks": 10482,
-      "contributors": [
-        "coreyhaines31",
-        "claude",
-        "rudycelekli",
-        "ampagent",
-        "aaronbeashel"
+        "keygraphVarun"
       ]
     },
     {
@@ -145,9 +53,9 @@
       "repo": "opendatalab / MinerU",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "language": "Python",
-      "stars_today": 403,
-      "total_stars": 89701,
-      "total_forks": 7228,
+      "stars_today": 968,
+      "total_stars": 90573,
+      "total_forks": 7270,
       "contributors": [
         "myhloli",
         "claude",
@@ -155,13 +63,28 @@
       ]
     },
     {
+      "url": "https://github.com/soxoj/maigret",
+      "repo": "soxoj / maigret",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "language": "Python",
+      "stars_today": 152,
+      "total_stars": 42929,
+      "total_forks": 3573,
+      "contributors": [
+        "soxoj",
+        "dependabot",
+        "kustermariocoding",
+        "GeneralTony007"
+      ]
+    },
+    {
       "url": "https://github.com/firecrawl/firecrawl",
       "repo": "firecrawl / firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
       "language": "TypeScript",
-      "stars_today": 515,
-      "total_stars": 226376,
-      "total_forks": 11803,
+      "stars_today": 1189,
+      "total_stars": 227352,
+      "total_forks": 11852,
       "contributors": [
         "mogery",
         "nickscamara",
@@ -170,19 +93,50 @@
       ]
     },
     {
-      "url": "https://github.com/obra/superpowers",
-      "repo": "obra / superpowers",
-      "description": "An agentic skills framework &amp; software development methodology that works.",
-      "language": "Shell",
-      "stars_today": 541,
-      "total_stars": 346115,
-      "total_forks": 30663,
+      "url": "https://github.com/shinyobjectz/raea",
+      "repo": "shinyobjectz / raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars_today": 318,
+      "total_stars": 9554,
+      "total_forks": 684,
       "contributors": [
-        "obra",
-        "arittr",
+        "shinyobjectz",
         "claude",
-        "clkao",
-        "arimu1"
+        "Sarverott",
+        "JimGHTB12",
+        "SirSicard"
+      ]
+    },
+    {
+      "url": "https://github.com/hatchet-dev/hatchet",
+      "repo": "hatchet-dev / hatchet",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "language": "Go",
+      "stars_today": 35,
+      "total_stars": 8752,
+      "total_forks": 597,
+      "contributors": [
+        "dependabot",
+        "abelanger5",
+        "mrkaye97",
+        "grutt",
+        "mnafees"
+      ]
+    },
+    {
+      "url": "https://github.com/bytedance/deer-flow",
+      "repo": "bytedance / deer-flow",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "language": "Python",
+      "stars_today": 376,
+      "total_stars": 88274,
+      "total_forks": 12642,
+      "contributors": [
+        "WillemJiang",
+        "MagicCube",
+        "claude",
+        "hetaoBackend"
       ]
     },
     {
@@ -190,61 +144,30 @@
       "repo": "physicsdolphin / nv-uefi-unlocker",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.",
       "language": "Rust",
-      "stars_today": 1170,
-      "total_stars": 5843,
+      "stars_today": 1774,
+      "total_stars": 7761,
       "total_forks": 2,
       "contributors": [
         "physicsdolphin",
         "claude",
         "Catnip202X",
         "steppergg",
-        "forgottenlab"
+        "Unbistrackted"
       ]
     },
     {
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "repo": "yushui2022 / Moltskin-Browser",
-      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies &amp; local runtime for AI agents (Claude, GPT/Codex, Antigravity &amp; MCP).",
+      "url": "https://github.com/OpenBMB/MiniCPM-o",
+      "repo": "OpenBMB / MiniCPM-o",
+      "description": "See, listen, and speak while thinking and acting.",
       "language": "Python",
-      "stars_today": 520,
-      "total_stars": 2802,
-      "total_forks": 425,
+      "stars_today": 213,
+      "total_stars": 28037,
+      "total_forks": 2207,
       "contributors": [
-        "yushui2022",
-        "Yeadon8888",
-        "ferqis",
-        "mxl123"
-      ]
-    },
-    {
-      "url": "https://github.com/NousResearch/hermes-agent",
-      "repo": "NousResearch / hermes-agent",
-      "description": "The agent that grows with you",
-      "language": "Python",
-      "stars_today": 776,
-      "total_stars": 278212,
-      "total_forks": 63948,
-      "contributors": [
-        "teknium1",
-        "kshitijk4poor",
-        "c2h5oh",
-        "OutThisLife",
-        "BearHuddleston"
-      ]
-    },
-    {
-      "url": "https://github.com/togg53192-cmd/jailbreaks",
-      "repo": "togg53192-cmd / jailbreaks",
-      "description": "LIST OF ALL MY JAILBREAKS",
-      "language": "Unknown",
-      "stars_today": 1164,
-      "total_stars": 0,
-      "total_forks": 0,
-      "contributors": [
-        "reblox01",
-        "raghavraut",
-        "rfhwef",
-        "RealThanhNguyxn"
+        "yiranyyu",
+        "iceflame89",
+        "yaoyuanTHU",
+        "YuzaChongyi"
       ]
     }
   ]
